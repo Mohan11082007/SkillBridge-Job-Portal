@@ -1,5 +1,7 @@
 # SkillBridge – Job Portal & Recruitment Platform
 
+🌐 Live Website: https://skillbridge-job-portal.netlify.app/
+
 A React + Node.js + Express + MongoDB job portal with a refreshed, presentation-focused interface.
 
 ## Presentation-ready frontend
